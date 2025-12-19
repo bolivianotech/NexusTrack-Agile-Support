@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>NexusTrack</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #1f1f1f; /* Approximate for oklch(0.145 0 0) */
+      color: #ffffff;
+      font-family: ui-sans-serif, system-ui, sans-serif;
+    }
+    /* Scrollbar styling */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1f1f1f; 
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #444; 
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #f46c04; 
+    }
+    .text-accent {
+      color: #f46c04;
+    }
+    .bg-accent {
+      background-color: #f46c04;
+    }
+    .border-accent {
+      border-color: #f46c04;
+    }
+    .hover-accent:hover {
+      background-color: #f46c04;
+      color: white;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "rxjs": "https://esm.sh/rxjs@^7.8.2?conditions=es2015",
+    "rxjs/operators": "https://esm.sh/rxjs@^7.8.2/operators?conditions=es2015",
+    "rxjs/ajax": "https://esm.sh/rxjs@^7.8.2/ajax?conditions=es2015",
+    "rxjs/webSocket": "https://esm.sh/rxjs@^7.8.2/webSocket?conditions=es2015",
+    "rxjs/testing": "https://esm.sh/rxjs@^7.8.2/testing?conditions=es2015",
+    "rxjs/fetch": "https://esm.sh/rxjs@^7.8.2/fetch?conditions=es2015",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "@angular/compiler": "https://esm.sh/@angular/compiler@18.2.0?external=rxjs",
+    "@angular/core": "https://esm.sh/@angular/core@18.2.0?external=rxjs",
+    "@angular/common": "https://esm.sh/@angular/common@18.2.0?external=rxjs",
+    "@angular/platform-browser": "https://esm.sh/@angular/platform-browser@18.2.0?external=rxjs",
+    "@angular/forms": "https://esm.sh/@angular/forms@18.2.0?external=rxjs"
+  }
+}
+</script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>
